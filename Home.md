@@ -1,1 +1,1 @@
-Welcome to the mhn wiki!
+Checkout the [MHN Troubleshooting Guide](MHN-Troubleshooting-Guide)
