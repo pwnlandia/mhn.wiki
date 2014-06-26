@@ -1,7 +1,7 @@
 # MHN Troubleshooting
 
 This is a Work in Progress troubleshooting guide to MHN, compiled from responses to questions
-to the MHN alias (mhn@threatstream.com).
+sent to the MHN alias (mhn@threatstream.com).
 
 ## I can't login to the MHN server web app
 
