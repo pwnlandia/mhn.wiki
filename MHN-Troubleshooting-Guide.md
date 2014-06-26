@@ -3,6 +3,30 @@
 This is a Work in Progress troubleshooting guide to MHN, compiled from responses to questions
 sent to the MHN alias (mhn@threatstream.com).
 
+## Password reset through the web app is not working and/or retrieving http://YOUR-SITE/static/mhn.rules causes a 404.
+
+I believe this is because your celery worker is not working.  Can you try this?
+
+    sudo supervisorctl status
+
+Is the status of your "mhn-celery-worker" FATAL or something other than RUNNING?  If so, then try this:
+
+    sudo supervisorctl restart
+
+If the mhn-celery-worker process still does not start cleanly.  Then try this:
+
+    cd $MHN_HOME/server
+    sudo chown www-data mhn.log
+    sudo supervisorctl start mhn-celery-worker
+
+If this fails (i.e. "sudo supervisorctl status" shows the process is not RUNNING after about 10 sec), then review these logs?
+
+   $MHN_HOME/server/worker.err
+   $MHN_HOME/server/worker.log
+   $MHN_HOME/server/mhn.log
+
+This steer you in the direction of the problem.
+
 ## I can't login to the MHN server web app
 
 Can you describe the error you're encountering when logging in?  Password failure?  Connection failure?
