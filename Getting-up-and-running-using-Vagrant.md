@@ -77,7 +77,16 @@ Now install MHN Server:
 
 Now open a web browser and visit http://10.254.254.100, login with the credentials created during MHN configuration above.
 
-Click through the various tabs.  Everything should work, but you should have now sensors and no attacks.  So, lets deploy dionaea to the honeypot VM.  Visit the deploy page (http://10.254.254.100/ui/manage-deploy/) and select "Ubuntu 12.04 Dionaea" from the drop down menu.  Now copy the deploy command.
+![dashboard-0-attacks](https://cloud.githubusercontent.com/assets/820464/3417597/fddaf676-fe3a-11e3-9724-855ae49ea7a4.png)
+
+Click through the various tabs.  Everything should work, but you should have now sensors and no attacks.  
+
+![attacks-0-attacks](https://cloud.githubusercontent.com/assets/820464/3417595/fdd5f6bc-fe3a-11e3-97df-22b50d511546.png)
+
+![sensors-0-sensors](https://cloud.githubusercontent.com/assets/820464/3417601/fddfe8c0-fe3a-11e3-9434-28aa5d8b99ad.png)
+
+
+So, lets deploy dionaea to the honeypot VM.  Visit the deploy page (http://10.254.254.100/ui/manage-deploy/) and select "Ubuntu 12.04 Dionaea" from the drop down menu.  Now copy the deploy command.
 
 Now, from your dev workstation, in the "mhn" directory, login to the honeypot VM and become root.  Then paste the deploy command (Do not copy my deploy command below, it will not work since your API Key will be different).  
 
