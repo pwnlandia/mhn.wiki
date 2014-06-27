@@ -94,7 +94,7 @@ Now copy the deploy command.
 
 ![deploy-command](https://cloud.githubusercontent.com/assets/820464/3417599/fddba15c-fe3a-11e3-8909-387de0339c5e.png)
 
-Now, from your dev workstation, in the "mhn" directory, login to the honeypot VM and become root.  Then paste the deploy command (Do not copy my deploy command below, it will not work since your API Key will be different).  
+Now, from your dev workstation, in the "mhn" directory, login to the honeypot VM and become root.  Then paste the deploy command.  **Do not copy my deploy command below, it will not work since your API Key will be different**.  
 
 	$ vagrant ssh honeypot
 	$ sudo su -
