@@ -86,13 +86,19 @@ Click through the various tabs.  Everything should work, but you should have now
 ![sensors-0-sensors](https://cloud.githubusercontent.com/assets/820464/3417601/fddfe8c0-fe3a-11e3-9434-28aa5d8b99ad.png)
 
 
-So, lets deploy dionaea to the honeypot VM.  Visit the deploy page (http://10.254.254.100/ui/manage-deploy/) and select "Ubuntu 12.04 Dionaea" from the drop down menu.  Now copy the deploy command.
+So, lets deploy dionaea to the honeypot VM.  Visit the deploy page (http://10.254.254.100/ui/manage-deploy/) and select "Ubuntu 12.04 Dionaea" from the drop down menu.  
+
+![select-script](https://cloud.githubusercontent.com/assets/820464/3417600/fddd0e3e-fe3a-11e3-92c6-13c70565fc85.png)
+
+Now copy the deploy command.
+
+![deploy-command](https://cloud.githubusercontent.com/assets/820464/3417599/fddba15c-fe3a-11e3-8909-387de0339c5e.png)
 
 Now, from your dev workstation, in the "mhn" directory, login to the honeypot VM and become root.  Then paste the deploy command (Do not copy my deploy command below, it will not work since your API Key will be different).  
 
 	$ vagrant ssh honeypot
 	$ sudo su -
-	$ wget "http://10.254.254.100/api/script/?text=true&script_id=1" -O deploy.sh && sudo bash deploy.sh http://10.254.254.100 x7ys7ud7du7d
+	$ wget "http://10.254.254.100/api/script/?text=true&script_id=1" -O deploy.sh && sudo bash deploy.sh http://10.254.254.100 TXDY189p
 
 Wait for the commands to complete.  It should take a couple minutes depending on your network connection.  Now run this command to ensure that the install worked.  You should see similar output.
 
@@ -100,6 +106,8 @@ Wait for the commands to complete.  It should take a couple minutes depending on
 	dionaea          RUNNING    pid 4368, uptime 0:00:26
 
 Visit http://10.254.254.100/ui/sensors/ and you should now have a new sensor named mhn-honeypot.
+
+![sensors-no-attacks](https://cloud.githubusercontent.com/assets/820464/3417602/fde3fdac-fe3a-11e3-8f15-fcc24fddb468.png)
 
 Let's generate some attack traffic.  Logout of the honeypot and log back into the MHN server.  For the sake of this demo we are going to generate attack traffic from here.  You should be able to use your dev workstation as well.
 
@@ -213,6 +221,12 @@ Let's generate some attack traffic.  Logout of the honeypot and log back into th
 
 Open your attacks page http://10.254.254.100/ui/attacks/ and you should see the connections from nmap's scans.  
 
+![attacks-with-attacks](https://cloud.githubusercontent.com/assets/820464/3417596/fddaae32-fe3a-11e3-953a-fc4102c73a38.png)
+
 Viewing the dashoard (http://10.254.254.100/ui/dashboard/) should should some stats on the attacks.
 
+![dashboard-with-attacks](https://cloud.githubusercontent.com/assets/820464/3417598/fddb7790-fe3a-11e3-9736-9ec89d677ff2.png)
+
 Viewing the sensors page (http://10.254.254.100/ui/sensors/) should show how many attacks for your sensor. 
+
+![sensors-with-attacks](https://cloud.githubusercontent.com/assets/820464/3417604/fde503be-fe3a-11e3-8bc5-f7b5e20223f9.png)
