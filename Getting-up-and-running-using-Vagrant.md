@@ -7,18 +7,19 @@ From your dev workstation, run these commands:
 	vagrant up
 
 At this point, you should have 2 VMs running and you can access them by using these commands.  
-**Note:** you must be in the mhn directory for these commands to work.
+**Note:** you must be in the `mhn` directory for these commands to work.
 
 	vagrant ssh server
 	vagrant ssh honeypot
 
-Using the included Vagrantfile config the two machines will be deployed together on a private network.  Here are the machine's IPs on the private network.  These are only needed for communications between these two VMs and likely will not work elsewhere.
+Using the included [Vagrantfile](https://github.com/threatstream/mhn/blob/master/Vagrantfile) config the two machines will be deployed together on a private network.  Here are the machines' IPs on the private network.  These are only needed for communications between these two VMs and likely will not work elsewhere.
 
 	MHN Server:   10.254.254.100  <== this important when configuring MHN below
 	MHN Honeypot: 10.254.254.101
 
 Now, lets walk through an install of MHN server and a dionaea honeypot
 
+	# from your "mhn" directory
 	$ vagrant ssh server
 
 	# you should now be logged into the server VM
@@ -37,7 +38,7 @@ Now, lets walk through an install of MHN server and a dionaea honeypot
 	hpfeeds-broker                   RUNNING    pid 10253, uptime 0:07:33
 	mnemosyne                        RUNNING    pid 28222, uptime 0:06:09
 
-Now, this is very important.  Since this is a private network deployment, you need to change a mnemosyne config option to support this.  Edit /opt/mnemosyne/mnemosyne.cfg and change `ignore_rfc1918` to `False`
+Now, **this is very important**.  Since this is a private network deployment, you need to change a mnemosyne config option to support this.  Edit `/opt/mnemosyne/mnemosyne.cfg` and change `ignore_rfc1918` to `False`.  It defaults to `True` because MHN is primarily used for public facing deployments.
 
 	[normalizer]
 	ignore_rfc1918 = False
@@ -206,5 +207,3 @@ Open your attacks page http://10.254.254.100/ui/attacks/ and you should see the 
 Viewing the dashoard (http://10.254.254.100/ui/dashboard/) should should some stats on the attacks.
 
 Viewing the sensors page (http://10.254.254.100/ui/sensors/) should show how many attacks for your sensor. 
-
-
