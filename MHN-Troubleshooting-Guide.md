@@ -332,8 +332,7 @@ can you run this command?  You should have output similar to mine:
 	"source_port" : 52923, "destination_port" : 8080, "identifier" :
 	"XXXXXX-XXXXXX-XXXXXXX-XXXXXXXX", "honeypot" : "dionaea" }
 
-### 
-I have an internally deployed honeypot and even when I scan it, I see not events in MHN.
+### I have an internally deployed honeypot and even when I scan it, I see not events in MHN.
 
 The issue is, out of the box, mnemosyne filters out attacks coming from rfc1918 addresses so, you need to deploy our version that doesn't.  Here are the steps:
 
