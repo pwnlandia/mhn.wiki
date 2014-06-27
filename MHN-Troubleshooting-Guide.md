@@ -331,3 +331,39 @@ can you run this command?  You should have output similar to mine:
 	ISODate("2014-06-21T13:06:08.296Z"), "source_ip" : "107.22.35.136",
 	"source_port" : 52923, "destination_port" : 8080, "identifier" :
 	"XXXXXX-XXXXXX-XXXXXXX-XXXXXXXX", "honeypot" : "dionaea" }
+
+### 
+I have an internally deployed honeypot and even when I scan it, I see not events in MHN.
+
+The issue is, out of the box, mnemosyne filters out attacks coming from rfc1918 addresses so, you need to deploy our version that doesn't.  Here are the steps:
+
+As root, run these commands.
+
+    cd /opt/mnemosyne/
+    git fetch origin 
+    git stash 
+    git checkout rfc1918_switch 
+    git stash pop
+
+Now, edit `mnemosyne.cfg` and append this to the end of the file.
+
+    [normalizer]
+    ignore_rfc1918 = False
+
+Lastly, run this command:
+
+    supervisorctl restart mnemosyne
+
+Then run.
+
+    supervisorctl status
+
+You should see something like this:
+
+    geoloc                           RUNNING    pid 16719, uptime 1:25:31
+    honeymap                         RUNNING    pid 17223, uptime 0:30:29
+    hpfeeds-broker                   RUNNING    pid 980, uptime 10 days, 5:19:51
+    mhn-celery-beat                  RUNNING    pid 961, uptime 10 days, 5:19:51
+    mhn-celery-worker                RUNNING    pid 14878, uptime 3:44:43
+    mhn-uwsgi                        RUNNING    pid 9580, uptime 9 days, 3:46:32
+    mnemosyne                        RUNNING    pid 17749, uptime 0:05:26
