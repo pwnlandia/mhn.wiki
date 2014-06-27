@@ -1,5 +1,3 @@
-## Getting up and running using Vagrant
-
 Make sure you have [vagrant](http://www.vagrantup.com/downloads.html) installed and a compatible VM provider.  Most of us use [Virtual Box](https://www.virtualbox.org/) for this.
 
 From your dev workstation, run these commands:
