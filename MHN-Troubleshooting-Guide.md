@@ -334,14 +334,14 @@ can you run this command?  You should have output similar to mine:
 
 ### I have an internally deployed honeypot and even when I scan it, I see not events in MHN.
 
-The issue is, out of the box, mnemosyne filters out attacks coming from rfc1918 addresses so, you need to deploy our version that doesn't.  Here are the steps:
+The issue is, out of the box, mnemosyne filters out attacks coming from rfc1918 addresses so, you need to configure it not to do so.  Here are the steps:
 
 As root, run these commands.
 
     cd /opt/mnemosyne/
     git fetch origin 
     git stash 
-    git checkout rfc1918_switch 
+    git merge origin/master 
     git stash pop
 
 Now, edit `mnemosyne.cfg` and append this to the end of the file.
