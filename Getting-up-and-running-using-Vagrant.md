@@ -77,7 +77,7 @@ Now install MHN Server:
 
 Now open a web browser and visit http://10.254.254.100, login with the credentials created during MHN configuration above.
 
-<img style="border:1px solid black" src="https://cloud.githubusercontent.com/assets/820464/3417597/fddaf676-fe3a-11e3-9724-855ae49ea7a4.png">
+<img style="border:1px solid black;" src="https://cloud.githubusercontent.com/assets/820464/3417597/fddaf676-fe3a-11e3-9724-855ae49ea7a4.png">
 
 Click through the various tabs.  Everything should work, but you should have now sensors and no attacks.  
 
