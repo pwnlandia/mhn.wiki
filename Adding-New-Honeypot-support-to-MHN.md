@@ -1,0 +1,6 @@
+Here is general what is required to get a new honeypot/sensor to work with MHN:
+
+1.  **hpfeeds** - The sensor should support the HPFeeds transport mechanism to ship log events (as JSON) in realtime and this should be configurable in some way so we can deploy automatically.  This is how we did it for Kippo: https://github.com/threatstream/kippo/compare/desaster:master...master.  If the log data is simple, then it is much easier than this.
+2. **deploy scrip** - The sensor needs to be deployable and configurable in an automated fashion so we can create a deploy script for it.  This is how we did it for Kippo: https://github.com/threatstream/mhn/compare/8fbd8d5651d8df96d42a8e8839b5310b562d53e8...master
+3. **mnemosyne normalizer** - Add a normalizer to convert the sensor's JSON format/schema to mnemsyne's schema (kippo example: https://github.com/threatstream/mnemosyne/blob/master/normalizer/modules/kippo_events.py).  This is for data ingest into MongoDB.
+4. **honeymap processsor** - Lastly, add a processor for honeymap (similar to mnemosyne's normalizer).  Kippo's processor:  https://github.com/threatstream/hpfeeds/blob/master/examples/geoloc/processors.py#L118.  This enables the events to be visualized in realtime.
