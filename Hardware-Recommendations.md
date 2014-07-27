@@ -4,13 +4,13 @@ With internal (behind the firewall) deployments I would expect your event counts
 
 We are currently using Digital Ocean for our MHN Server and various cloud service providers for honeypots.  
 
-MHN Server
+## MHN Server
 
  * 4GB RAM
  * dual core processor
  * 40 GB drive.
 
-Honeypots
+## Honeypots
 
  * 512MB-1GB RAM
  * dual core CPU
