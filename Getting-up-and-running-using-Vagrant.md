@@ -2,7 +2,7 @@ Make sure you have [vagrant](http://www.vagrantup.com/downloads.html) installed 
 
 From your dev workstation, run these commands:
 
-	git clone git@github.com:threatstream/mhn.git
+	git clone https://github.com/threatstream/mhn.git
 	cd mhn
 	vagrant up
 
