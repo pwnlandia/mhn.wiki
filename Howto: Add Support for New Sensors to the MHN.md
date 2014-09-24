@@ -1,5 +1,3 @@
-# Howto: Add Support for New Sensors to the MHN
-
 A Brief how-to for adding support for new honeypots or sensors to MHN.
 
 ## Hpfeeds Support
