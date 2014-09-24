@@ -1,3 +1,100 @@
+# Howto: Add Support for New Sensors to the MHN
+
+A Brief how-to for adding support for new honeypots or sensors to MHN.
+
+## Hpfeeds Support
+
+Make sure the honeypot or sensor has support for reporting its data through hpfeeds.  Add support if necessary.  Ideally the sensor reports its data as JSON.  Any binary format should work though.
+
+Example use of hpfeeds for publishing data
+
+```
+import hpfeeds, json
+
+hpclient = hpfeeds.new(host, port, ident, secret)
+hpclient.publish("channel.events", json.dumps({"src_ip": "4.4.4.4", "dst_ip": "2.1.12.1" }))
+```
+
+Full Example for Wordpot: https://github.com/threatstream/wordpot/pull/1/files
+
+## Honeymap Support
+
+Add a function that will take a record from your sensor, normalize it and perform IP Geolocation on the record.  This enables the record to be rendered on HoneyMap.  The normalized record should be a dictionary with these fields:
+
+```
+'type'
+'sensor'
+'time'
+'latitude'
+'longitude'
+'source'
+'city'
+'country'
+'countrycode'
+# optional
+'latitude2'
+'longitude2'
+'city2'
+'country2'
+'countrycode2'
+```
+
+Full example for Wordpot: https://github.com/threatstream/hpfeeds/pull/9/files
+
+## Mnemosyne Support
+
+Add support to nmemosyne so the data can be normlized and indexed into MongoDB.  This consists of adding a `normalizer` module and importing this module into `normalizer/normalizer.py`.  This normalizer takes the event as it came from the honeypot, decodes it (e.g. `json.loads()`) and transforms it into at least a session record with the following structure:
+
+```
+session = {
+	'timestamp': submission_timestamp,
+	'source_ip': o_data['source_ip'],
+	'source_port': int(o_data['source_port']),
+	'destination_ip': o_data['dest_ip'],
+	'destination_port': int(o_data['dest_port']),
+	'honeypot': 'wordpot',
+	'protocol': 'http'
+}
+```
+
+Full Example for Wordpot: https://github.com/threatstream/mnemosyne/pull/7/files
+
+## MHN Deploy Script
+
+Lastly, you need to create a script that can be used to automatically deploy the honeypot/sensor and register the honeypot and its data flows with MHN. 
+
+See the example script and script registration for Wordpot: https://github.com/threatstream/mhn/pull/67/files
+
+## Updating hpfeeds permissions
+
+Most new honeypots will publish data to their own honeypot specific hpfeeds channels.  Becuase of this, you need to be sure to update the accounts associated with mnemosyne and the geloc process.  Menmosyne is responsible for indexing and storing the honeypot data so it need to be able subscribe to the honeypot's channel.  Geoloc is responsible for normalizing and IP Geolocating events for honeymap and it needs to be able to subscribe to the honeypot's channel.  Here are the MongoDB commands to accomplish this:
+
+Open the mongodb console and connect to the "hpfeeds" database:
+
+```
+$ mongo hpfeeds
+MongoDB shell version: 2.6.2
+connecting to: hpfeeds
+```
+
+Append the new honeypot channel name to mnemosyne's "subscribe" field.
+
+```
+> db.auth_key.update({"identifier": "mnemosyne"}, {"$push": {"subscribe": "wordpot.events"} })
+WriteResult({ "nMatched" : 1, "nUpserted" : 0, "nModified" : 1 })
+```
+
+Append the new honeypot channel name to geoloc's "subscribe" field.
+
+```
+> db.auth_key.update({"identifier": "geoloc"}, {"$push":{ "subscribe": "wordpot.events" }})
+WriteResult({ "nMatched" : 1, "nUpserted" : 0, "nModified" : 1 })
+```
+
+---
+
+# OLD: Here for reference only.
+
 Here is general what is required to get a new honeypot/sensor to work with MHN:
 
 1.  **hpfeeds** - The sensor should support the HPFeeds transport mechanism to ship log events (as JSON) in realtime and this should be configurable in some way so we can deploy automatically.  This is how we did it for Kippo: https://github.com/threatstream/kippo/compare/desaster:master...master.  If the log data is simple, then it is much easier than this.
