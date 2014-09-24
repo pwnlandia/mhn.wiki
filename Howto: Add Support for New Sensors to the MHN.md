@@ -1,8 +1,8 @@
-A Brief how-to for adding support for new honeypots or sensors to MHN.
+A Brief how-to for adding support for new honeypots or sensors to MHN.  In this howto we provide an overview of the steps involved as well as providing links to a real example of adding support to MHN for [Wordpot](http://brindi.si/g/projects/wordpot.html), a Word Press honeypot that originally had no support for hpfeeds.
 
 ## Hpfeeds Support
 
-Make sure the honeypot or sensor has support for reporting its data through hpfeeds.  Add support if necessary.  Ideally the sensor reports its data as JSON.  Any binary format should work though.
+Hpfeeds is a transport protocol use by many honeypots released by the honeypot project.  MHN uses it for collecting data from honeypots.  Make sure the honeypot/sensor has support for reporting its data through hpfeeds.  Add support if necessary; this is usually pretty straight forward.  Ideally the sensor reports its data as JSON.  Any binary format should work though.
 
 Example use of hpfeeds for publishing data
 
@@ -41,7 +41,7 @@ Full example for Wordpot: https://github.com/threatstream/hpfeeds/pull/9/files
 
 ## Mnemosyne Support
 
-Add support to nmemosyne so the data can be normlized and indexed into MongoDB.  This consists of adding a `normalizer` module and importing this module into `normalizer/normalizer.py`.  This normalizer takes the event as it came from the honeypot, decodes it (e.g. `json.loads()`) and transforms it into at least a session record with the following structure:
+Add support to nmemosyne so the data can be normalized and indexed into MongoDB.  This consists of adding a `normalizer` module and importing this module into `normalizer/normalizer.py`.  This normalizer takes the event as it came from the honeypot, decodes it (e.g. `json.loads()`) and transforms it into at least a session record with the following structure:
 
 ```
 session = {
@@ -65,7 +65,7 @@ See the example script and script registration for Wordpot: https://github.com/t
 
 ## Updating hpfeeds permissions
 
-Most new honeypots will publish data to their own honeypot specific hpfeeds channels.  Becuase of this, you need to be sure to update the accounts associated with mnemosyne and the geloc process.  Menmosyne is responsible for indexing and storing the honeypot data so it need to be able subscribe to the honeypot's channel.  Geoloc is responsible for normalizing and IP Geolocating events for honeymap and it needs to be able to subscribe to the honeypot's channel.  Here are the MongoDB commands to accomplish this:
+Most new honeypots will publish data to their own honeypot specific hpfeeds channels.  Because of this, you need to be sure to update the accounts associated with mnemosyne and the geoloc process.  Mnemosyne is responsible for indexing and storing the honeypot data so it need to be able subscribe to the honeypot's channel.  Geoloc is responsible for normalizing and IP Geolocating events for honeymap and it needs to be able to subscribe to the honeypot's channel.  Here are the MongoDB commands to accomplish this:
 
 Open the mongodb console and connect to the "hpfeeds" database:
 
