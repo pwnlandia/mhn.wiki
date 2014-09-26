@@ -57,11 +57,35 @@ session = {
 
 Full Example for Wordpot: https://github.com/threatstream/mnemosyne/pull/7/files
 
+When deploying this new code make sure the new channel name (e.g. `wordpot.events`) is appended to the `channel` variable in mnemosyne's config file `/opt/mnemosyne/mnemosyne.cfg`.  If this is not done mnemosyne will not even see these new events.
+
 ## MHN Deploy Script
 
 Lastly, you need to create a script that can be used to automatically deploy the honeypot/sensor and register the honeypot and its data flows with MHN. 
 
 See the example script and script registration for Wordpot: https://github.com/threatstream/mhn/pull/67/files
+
+When deploying this new code, make sure to update the `/opt/mhn/server/config.py` with the mapping of the honeypot to the channels it is allowed to publish to.  Example:
+
+```
+HONEYPOT_CHANNELS = {
+    'dionaea': [
+        'mwbinary.dionaea.sensorunique',
+        'dionaea.capture',
+        'dionaea.capture.anon',
+        'dionaea.caputres',
+        'dionaea.connections'
+    ],
+    'conpot': ['conpot.events'],
+    'snort': ['snort.alerts'],
+    'kippo': ['kippo.sessions'],
+    'thug': ['thug.files', 'thug.events'],
+    'glastopf': ['glastopf.files', 'glastopf.events'],
+    'amun': ['amun.events'],
+    'wordpot': ['wordpot.events'],  # <-- Needed to add this line for word pot.
+}
+
+```
 
 ## Updating hpfeeds permissions
 
