@@ -39,6 +39,8 @@ Add a function that will take a record from your sensor, normalize it and perfor
 
 Full example for Wordpot: https://github.com/threatstream/hpfeeds/pull/9/files
 
+Also, update MHN's install script for honeymap so it subscribes to the new honeypot's channel.  Example: https://github.com/threatstream/mhn/blob/master/scripts/install_honeymap.sh
+
 ## Mnemosyne Support
 
 Add support to nmemosyne so the data can be normalized and indexed into MongoDB.  This consists of adding a `normalizer` module and importing this module into `normalizer/normalizer.py`.  This normalizer takes the event as it came from the honeypot, decodes it (e.g. `json.loads()`) and transforms it into at least a session record with the following structure:
