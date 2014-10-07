@@ -39,7 +39,32 @@ Add a function that will take a record from your sensor, normalize it and perfor
 
 Full example for Wordpot: https://github.com/threatstream/hpfeeds/pull/9/files
 
+---
+
 Also, update MHN's install script for honeymap so it subscribes to the new honeypot's channel.  Example: https://github.com/threatstream/mhn/blob/master/scripts/install_honeymap.sh
+
+```
+cat > /opt/hpfeeds/geoloc.json <<EOF
+{
+    "HOST": "localhost",
+    "PORT": 10000,
+    "IDENT": "geoloc", 
+    "SECRET": "$SECRET",
+    "CHANNELS": [
+        "dionaea.connections",
+        "dionaea.capture",
+        "glastopf.events",
+        "beeswarm.hive",
+        "kippo.sessions",
+        "conpot.events",
+        "snort.alerts",
+        "amun.events",
+        "wordpot.events"
+    ],
+    "GEOLOC_CHAN": "geoloc.events"
+}
+EOF
+```
 
 ## Mnemosyne Support
 
