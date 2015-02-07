@@ -8,10 +8,10 @@ When troubleshooting snort, it is helpful to run these commands/
 3. Contents of /opt/snort/etc/snort.conf  (on the snort sensor)
 4. Output of this command (on the MHN Server):
 
-   mongo hpfeeds
-   > db.auth_key.find({'publish': ['snort.alerts']})
+    mongo hpfeeds
+    > db.auth_key.find({'publish': ['snort.alerts']})
 
 ​5. Output of this command (on the MHN Server):
 
-   mongo mnemosyne
-   > db.session.find({'honeypot': 'snort'})
+    mongo mnemosyne
+    > db.session.find({'honeypot': 'snort'})
