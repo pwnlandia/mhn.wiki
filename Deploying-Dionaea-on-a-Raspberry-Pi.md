@@ -1,6 +1,8 @@
 ## Deploying Dionaea on a Raspberry Pi using MHN
 **by [nathanmyee](https://github.com/nathanmyee)**
 
+For questions regarding this article, please contact <modern-honey-network@googlegroups.com>.
+
 ## Requirements
 * Raspberry Pi (obviously!)
 * SD card (4GB or larger)
