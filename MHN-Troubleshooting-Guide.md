@@ -366,3 +366,29 @@ You should see something like this:
     mhn-celery-worker                RUNNING    pid 14878, uptime 3:44:43
     mhn-uwsgi                        RUNNING    pid 9580, uptime 9 days, 3:46:32
     mnemosyne                        RUNNING    pid 17749, uptime 0:05:26
+
+## I can't reset my password because I fat fingered the email during the install
+
+Try this:
+
+```
+cd /opt/mhn/server
+sudo sqlite3 mhn.db 
+sqlite> select * from user;   
+```
+
+Find the ID associated with the fat fingered email address. It will probably be 1.
+
+```
+sqlite> update user set email='your.real.email@gmail.com' where id=1;
+sqlite> .quit
+```
+
+Now run the password reset script
+
+```
+sudo su - 
+cd /opt/mhn
+source env/bin/activate
+python server/manual_password_reset.py
+```
