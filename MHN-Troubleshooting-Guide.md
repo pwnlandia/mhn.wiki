@@ -1,7 +1,7 @@
 # MHN Troubleshooting
 
 This is a Work in Progress troubleshooting guide to MHN, compiled from responses to questions
-sent to the MHN alias (mhn@threatstream.com).
+sent to the MHN Google Group (modern-honey-network@googlegroups.com).
 
 ## Password reset through the web app is not working and/or retrieving http://YOUR-SITE/static/mhn.rules causes a 404.
 
