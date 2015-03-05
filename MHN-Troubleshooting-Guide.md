@@ -392,3 +392,19 @@ cd /opt/mhn
 source env/bin/activate
 python server/manual_password_reset.py
 ```
+
+## I input the wrong URL for my honeymap server during the installation
+
+edit this file: `/opt/mhn/server/config.py`
+
+Change this variable to the correct URL:
+
+```
+HONEYMAP_URL = 'http://10.0.0.1:3000'
+```
+
+Then restart mhn-uwsgi:
+
+```
+sudo supervisorctl restart mhn-uwsgi
+```
