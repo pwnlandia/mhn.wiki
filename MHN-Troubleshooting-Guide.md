@@ -34,6 +34,7 @@ Can you describe the error you're encountering when logging in?  Password failur
 If password failure, can you try this (you should see similar output to mine below, if not, it indicates a problem).
 The `select` statement is useful to verify that the user you expect to exist does in fact exist.
 
+        # sudo su -
 	# cd $MHN_HOME/server/
 
 	# sqlite3 mhn.db
