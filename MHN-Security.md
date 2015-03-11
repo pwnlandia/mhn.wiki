@@ -7,6 +7,8 @@ The following ports need to be enabled and allowed by firewall rules on MHN serv
 TCP:443
 TCP:3000
 
+MHN Server creates a self signed SSL certificate for basic HTTPS security at install time, using a real certificate is recommended in a production environment.  This can easily be added to the NGINX config on the MHN Server.
+
 
 ## Honeypot Security
 
