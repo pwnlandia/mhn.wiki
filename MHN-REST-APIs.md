@@ -27,3 +27,9 @@ Return the metadata associated with the IP (mainly from p0f today).
 ```
 /api/metadata/?api_key=XXXXXXXXXX&ip=8.8.8.8
 ```
+
+Return some stats on IPs who have "attacked" your honeypots
+
+```
+/api/attacker_stats/8.8.8.8/?api_key=XXXXXXXXXX
+```
