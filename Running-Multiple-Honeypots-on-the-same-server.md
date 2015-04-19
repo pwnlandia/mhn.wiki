@@ -1,0 +1,7 @@
+You basically just should avoid these
+combos:
+
+choose one or modify to listen on different ports (listens on port 80): conpot, glastopf, wordpot, shockpot
+chose one modify to listen on different ports (listens on windows ports 445, 139, etc): Amun, Dionaea
+
+These can be run with each other and any of the others: kippo, snort, suricata, p0f.  Running Snort and Suricata together is generally not necessary though.
