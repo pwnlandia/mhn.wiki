@@ -9,7 +9,6 @@ General Steps:
 1. Go to the MHN add sensor page and add your sensor: http://<YOUR_MHN_SERVER>/ui/add-sensor/.  This will provide you with a UUID you will need for the next step.
 
 2. Add an identifier and secret (and channels) to the hpfeeds auth_key database.  Here's how:
-
 ```
 IDENT=<UUID FROM MHN>
 SECRET=<CHOOSE A RANDOM STRING OF LETTERS AND NUMBERS, THE LONGER THE BETTER>
