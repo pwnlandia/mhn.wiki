@@ -20,6 +20,5 @@ cd /opt/hpfeeds/broker
 source env/bin/activate
 python add_user.py "$IDENT" "$SECRET" "$PUBLISH_CHANNELS" "$SUBSCRIBE_CHANNELS"
 ```
-
 3. Configure the honeypot's hfeeds section to use your MHN server's IP, identifier, secret, and channels.  The deploy_*.sh scripts in https://github.com/threatstream/mhn/tree/master/scripts/ have the specific steps for specific sensor.  Please look at these scripts to see which configs need to be modified.
 4. Restart the honeypot and make sure data is flowing.  If your sensors was pre-deployed, then steps for restarting are up to you.  MHN uses supervisord for managing honeypots and `supervisorctl restart <HONEYPOT>` is how we do it.
