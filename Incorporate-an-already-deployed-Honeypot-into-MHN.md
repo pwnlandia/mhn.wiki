@@ -1,5 +1,3 @@
-## THIS IS A WORK IN PROGRESS
-
 This page explains how you can take a honeypot that is already deployed and bring it under MHN's management.
 
 Note: it is often easier to just redeploy the honeypot using MHN than it is to manually integrate an existing sensor since some sensors don't come with hpfeeds support.
