@@ -1,5 +1,3 @@
-This is a work in progress.
-
 Note: The `_id` field has been omitted from each of the examples below.
 
 # nmemosyne database
