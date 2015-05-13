@@ -1,7 +1,8 @@
-## Support
+## Support/Troubleshooting
 
-* Checkout the [MHN Troubleshooting Guide](MHN-Troubleshooting-Guide).  
+* [MHN Troubleshooting Guide](MHN-Troubleshooting-Guide).  
 * [modern-honey-network Google Group](https://groups.google.com/forum/#!forum/modern-honey-network)
+* [Troubleshooting Snort and MHN](Troubleshooting-Snort-and-MHN)
 
 ## Data
 
@@ -15,12 +16,6 @@
 * [Howto: Add Support for New Sensors to the MHN](Howto%3A-Add-Support-for-New-Sensors-to-the-MHN)
 * [Incorporate an already deployed Honeypot into MHN](Incorporate-an-already-deployed-Honeypot-into-MHN)
 * [Running Multiple Honeypots on the same server](Running-Multiple-Honeypots-on-the-same-server)
-
-
-## Troubleshooting
-
-* [MHN Troubleshooting Guide](MHN-Troubleshooting-Guide)
-* [Troubleshooting Snort and MHN](Troubleshooting-Snort-and-MHN)
 
 ## Development
 
