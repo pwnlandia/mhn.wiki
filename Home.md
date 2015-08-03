@@ -17,6 +17,7 @@
 * [Howto: Add Support for New Sensors to the MHN](Howto%3A-Add-Support-for-New-Sensors-to-the-MHN)
 * [Incorporate an already deployed Honeypot into MHN](Incorporate-an-already-deployed-Honeypot-into-MHN)
 * [Running Multiple Honeypots on the same server](Running-Multiple-Honeypots-on-the-same-server)
+* [Uninstalling Honeypots](Uninstalling-Honeypots)
 
 ## Development
 
