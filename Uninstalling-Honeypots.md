@@ -1,3 +1,5 @@
+This page covers how to uninstall honeypots and sensors that MHN installs.  This is a Work in progress.
+
 ## Uninstalling Dionaea
 
 ```
@@ -6,4 +8,4 @@ rm -rf /var/dionaea/wwwroot /var/dionaea/binaries /var/dionaea/log /etc/dionaea/
 supervisorctl update
 ```
 
-Others will be added as time permits
+
