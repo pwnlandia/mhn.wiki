@@ -2,7 +2,7 @@
 
 Copy your SSL key files into `/etc/ssl/private/`.
 
-Copy the configs below into `/etc/nginx/sites-enabled/`.  Modify them for your environment.  Specifically change the domain name (your.mhn.domainname.com) and key files (`your.mhn.domainname.com.pem`).
+Copy the configs below into `/etc/nginx/sites-enabled/`.  Modify them for your environment.  Specifically change the key filenames (`your.mhn.domainname.com.pem`).
 
 Restart nginx:
 
@@ -21,7 +21,7 @@ server {
         try_files $uri @mhnserver; 
     }
     
-    root /opt/MHN/server;
+    root /opt/mhn/server;
 
     location @mhnserver {
       include uwsgi_params;
@@ -29,7 +29,7 @@ server {
     }
 
     location  /static {
-      alias /opt/MHN/server/mhn/static;
+      alias /opt/mhn/server/mhn/static;
     }
 }
 ```
@@ -42,7 +42,7 @@ MAKE SURE TO REPLACE your.mhn.domainname.com with your domain name.
 server {
     listen               80;
     listen              443 ssl;
-    server_name         your.mhn.domainname.com;
+    server_name         _;
     ssl_certificate     /etc/ssl/private/your.mhn.domainname.com.pem;
     ssl_certificate_key /etc/ssl/private/your.mhn.domainname.com.pem;
 
@@ -62,7 +62,7 @@ server {
     }
 
     location  /static {
-      alias /opt/MHN/server/mhn/static;
+      alias /opt/mhn/server/mhn/static;
     }
 }
 
@@ -84,7 +84,7 @@ server {
 	root /opt/honeymap/client;
 	index index.html index.htm;
 
-	server_name your.mhn.domainname.com;
+	server_name _;
 
 	location / {
 		try_files $uri $uri/ /index.html;
