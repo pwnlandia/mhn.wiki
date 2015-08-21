@@ -13,7 +13,7 @@ Migrating MHN:
    sudo /etc/init.d/mongod stop
 ```
 * install MHN as new on the new box (mainly to get all the OS packages installed properly)
-* `rm -rf /opt/{mhn,hpfeeds,honeymap,mnemosyne}` on the new box, this will be replaced by the dirs via rsync
+* `rm -rf /opt/{mhn,hpfeeds,honeymap,mnemosyne,splunk*}` on the new box, this will be replaced by the dirs via rsync
 * rsync the entire /opt/* directory down to your new box
 * `rm -rf /var/log/mhn/*` on the new box, this will get replaced by the data via rysnc
 * rsync the entire `/var/log/mhn/*` directory down to your new box
