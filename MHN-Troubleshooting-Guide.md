@@ -15,15 +15,15 @@ Is the status of your "mhn-celery-worker" FATAL or something other than RUNNING?
 
 If the mhn-celery-worker process still does not start cleanly.  Then try this:
 
-    cd $MHN_HOME/server
+    cd /var/log/mhn/
     sudo chown www-data mhn.log
     sudo supervisorctl start mhn-celery-worker
 
 If this fails (i.e. "sudo supervisorctl status" shows the process is not RUNNING after about 10 sec), then review these logs?
 
-   $MHN_HOME/server/worker.err
-   $MHN_HOME/server/worker.log
-   $MHN_HOME/server/mhn.log
+   /var/log/mhn/worker.err
+   /var/log/mhn/worker.log
+   /var/log/mhn/mhn.log
 
 This steer you in the direction of the problem.
 
