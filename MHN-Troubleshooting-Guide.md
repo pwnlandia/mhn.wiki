@@ -21,11 +21,13 @@ If the mhn-celery-worker process still does not start cleanly.  Then try this:
 
 If this fails (i.e. "sudo supervisorctl status" shows the process is not RUNNING after about 10 sec), then review these logs?
 
-   /var/log/mhn/worker.err
-   /var/log/mhn/worker.log
-   /var/log/mhn/mhn.log
+```
+/var/log/mhn/worker.err
+/var/log/mhn/worker.log
+/var/log/mhn/mhn.log
+```
 
-This steer you in the direction of the problem.
+This should steer you in the direction of the problem.
 
 ## I can't login to the MHN server web app
 
