@@ -160,7 +160,7 @@ problem.
 	Chain OUTPUT (policy ACCEPT)
 	target     prot opt source               destination
 
-	# cd /var/log
+	# cd /var/log/mhn/
 	# tail -f hpfeeds-broker.err
 	DEBUG:root:broker publish to dionaea.connections by ('XXX.XXX.XXX.XXX', 49187)
 	DEBUG:root:broker publish to geoloc.events by ('127.0.0.1', 42282)
