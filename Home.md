@@ -8,6 +8,7 @@
 ## Data
 
 * [Exporting Honeypot Data from MHN](Exporting-Honeypot-Data-from-MHN)
+* [Backing Up and Restoring MHN](Backing-Up-and-Restoring-MHN)
 * [MHN REST APIs](MHN-REST-APIs)
 * [MHN's MongoDB Collections](MHN's-MongoDB-Collections)
 * [R package for MHN REST APIs](https://github.com/hrbrmstr/mhn) by [Bob Rudis (@hrbrmstr)](https://twitter.com/hrbrmstr)
