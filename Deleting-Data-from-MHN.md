@@ -4,7 +4,7 @@ Run the following from your MHN server.  This should clear out the attacks page 
 
 ```
 mongo mnemosyne
-> db.sessions.remove({})
+> db.session.remove({})
 > db.metadata.remove({})
 > db.counts.remove({})
 > db.file.remove({})
