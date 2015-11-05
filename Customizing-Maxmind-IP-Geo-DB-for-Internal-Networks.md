@@ -1,6 +1,6 @@
 This howto walks through creating a customer Maxmind IP geo DB for use with MHN and honeymap so this database can be used to geolocate hosts that reside in private IP space.  As time permits, this will be incorporated into MHN as a more fully supported software feature.  For now, it is manual.
 
-### 1. Download and install mmutils
+### 1. Download and install mmutils:
 
 ```
 git clone https://github.com/mteodoro/mmutils.git
@@ -10,7 +10,7 @@ source env/bin/activate
 pip install -r requirements.txt
 ```
 
-### 2. Download the Maxmind CSV files
+### 2. Download the Maxmind CSV files:
 
 ```
 wget http://geolite.maxmind.com/download/geoip/database/GeoLiteCity_CSV/GeoLiteCity-latest.zip
@@ -19,7 +19,7 @@ unzip GeoLiteCity-latest.zip
 unzip GeoIPASNum2.zip
 ```
 
-### 3. Use mmutils to convert the GeoLiteCity CSVs into a single flat CSV.  
+### 3. Use mmutils to convert the GeoLiteCity CSVs into a single flat CSV:
 
 NOTE: your GeoLiteCity_20151006 will likely be named something different since it is based on the date the file was generated.
 
@@ -27,7 +27,7 @@ NOTE: your GeoLiteCity_20151006 will likely be named something different since i
 time python csv2dat.py -l GeoLiteCity_20151006/GeoLiteCity-Location.csv  flat GeoLiteCity_20151006/GeoLiteCity-Blocks.csv > GeoLiteCity-flat.csv
 ```
 
-### 4. Create a CSV file named "mynetworks.csv" of your IP space mapped to its geographic location.  
+### 4. Create a CSV file named "mynetworks.csv" of your IP space mapped to its geographic location:
 
 The CSV should have the following columns: startIP,endIP,country,region,city,postalCode,latitude,longitude,metroCode,areaCode.
 
@@ -62,7 +62,7 @@ startIP,endIP,country,region,city,postalCode,latitude,longitude,metroCode,areaCo
 
 ```
 
-### 5. Create a new CSV that is the "GeoLiteCity-flat.csv" and "mynetworks.csv" combined.
+### 5. Create a new CSV that is the "GeoLiteCity-flat.csv" and "mynetworks.csv" combined:
 
     cat mynetworks.csv GeoLiteCity-flat.csv > GeoLiteCity-and-mynetworks.csv
     
@@ -83,7 +83,7 @@ startIP,endIP,country,region,city,postalCode,latitude,longitude,metroCode,areaCo
 ```
 
 
-### 6. Convert the flat file to Maxmind's binary format.  
+### 6. Convert the flat file to Maxmind's binary format: 
 
 Note: this command took ~2 min to run for me.
 
@@ -128,7 +128,7 @@ In [3]: print json.dumps(geo.record_by_addr('10.0.0.1'), indent=4, sort_keys=Tru
 }
 ```
 
-### 8. Copy this file to /opt/
+### 8. Copy mmcity.dat to /opt/GeoLiteCity.dat:
 
 ```
 sudo cp /opt/GeoLiteCity.dat /opt/GeoLiteCity.dat.bak
