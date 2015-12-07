@@ -98,3 +98,30 @@ server {
 	}
 }
 ```
+
+## /etc/nginx/sites-available/splunk-https
+
+```
+map $http_upgrade $connection_upgrade {
+        default upgrade;
+        ''      close;
+}
+
+server {
+        listen   8001 ssl;
+        ssl_certificate     /etc/ssl/private/your.mhn.domainname.com.pem;
+        ssl_certificate_key /etc/ssl/private/your.mhn.domainname.com.pem;
+
+        root /tmp;
+        index index.html index.htm;
+
+        server_name _;
+
+        location / {
+                proxy_pass http://localhost:8000;
+                proxy_http_version 1.1;
+                proxy_set_header Upgrade $http_upgrade;
+                proxy_set_header Connection $connection_upgrade;
+        }
+}
+```
