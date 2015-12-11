@@ -16,3 +16,5 @@ Example entry in the RPZ zone:
 malicious-domain.com        A 192.168.2.5
 *.malicious-domain.com      A 192.168.2.5
 ```
+
+ref: http://www.zytrax.com/books/dns/ch7/rpz.html
