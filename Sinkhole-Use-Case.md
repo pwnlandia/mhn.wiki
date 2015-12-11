@@ -8,3 +8,11 @@ Implementation:
 2. Setup a server for use as the sinkhole server with a static IP address (Ubuntu tends to work best).
 3. Deploy the following sensors to the sinkhole server: Dionaea, Kippo, p0f, and snort.
 4. Make the IP of your sinkhole server and make it the destination of the RPZ entries.
+
+Example entry in the RPZ zone:
+
+```
+# 192.168.2.5 - IP of the sinkhole server
+malicious-domain.com        A 192.168.2.5
+*.malicious-domain.com      A 192.168.2.5
+```
