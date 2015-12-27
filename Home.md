@@ -1,3 +1,8 @@
+## Training
+
+* [BSidesLV 2015: Deploying Managing and Leveraging Honeypots in the Enterprise Using Open Source Tools (Slides)](http://www.slideshare.net/jasontrost/deploying-managing-and-leveraging-honeypots-in-the-enterprise-using-open-source-tools)
+* [BSidesLV 2015: Deploying Managing and Leveraging Honeypots in the Enterprise Using Open Source Tools (Exercises)](http://bit.ly/honey-labs)
+
 ## Support/Troubleshooting
 
 * [MHN Troubleshooting Guide](MHN-Troubleshooting-Guide).  
