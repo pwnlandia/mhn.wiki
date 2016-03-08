@@ -26,6 +26,7 @@
 * [Incorporate an already deployed Honeypot into MHN](Incorporate-an-already-deployed-Honeypot-into-MHN)
 * [Running Multiple Honeypots on the same server](Running-Multiple-Honeypots-on-the-same-server)
 * [Uninstalling Honeypots](Uninstalling-Honeypots)
+* [Sniff on a difference interface than eth0 for Snort and p0f](Sniff-on-a-difference-interface-than-eth0-for-Snort-and-p0f)
 
 ## Development
 
