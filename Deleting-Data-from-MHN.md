@@ -11,6 +11,5 @@ mongo mnemosyne
 > db.hpfeed.remove({})
 > db.dork.remove({})
 > db.url.remove({})
-> db.metadata.remove({})
 > db.daily_stats.remove({})
 ```
