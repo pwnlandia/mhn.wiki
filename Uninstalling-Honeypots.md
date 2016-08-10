@@ -22,5 +22,14 @@ supervisorctl update
 rm -rf /var/empty/p0f /opt/p0f /var/log/p0f.*
 ```
 
+## Uninstalling snort
+
+```
+# as root
+rm /etc/supervisor/conf.d/snort.conf
+supervisorctl update
+rm -rf /opt/snort/ rm /etc/cron.daily/update_snort_rules.sh
+```
+
 
 
