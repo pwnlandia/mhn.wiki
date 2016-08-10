@@ -1,5 +1,9 @@
 This page covers how to uninstall honeypots and sensors that MHN installs.  This is a Work in progress.
 
+With most honeypots deployed using MHN, uninstalling means you simply remove the supervisor config, call `supervisorctl update` and then remove the `/opt/$HONEYPOT` directory and any logs in `/var/log/` pertaining to the honeypot.
+
+Some specific examples:
+
 ## Uninstalling Dionaea
 
 ```
