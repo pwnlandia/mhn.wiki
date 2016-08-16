@@ -22,4 +22,4 @@ to this:
 INTERFACE=venet0
 ```
 
-
+Or edit this file: `/etc/supervisor/conf.d/snort.conf`and change `eth0` as needed.
