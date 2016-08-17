@@ -22,4 +22,7 @@ to this:
 INTERFACE=venet0
 ```
 
-Or edit this file: `/etc/supervisor/conf.d/snort.conf`and change `eth0` as needed.
+Or edit these files: 
+
+* `/etc/supervisor/conf.d/snort.conf` - change `eth0` as needed 
+* `/opt/snort/etc/snort.conf` - change `ipvar HOME_NET X.X.X.X` as needed (note: X.X.X.X will be an IP address with numbers instead of X's)
