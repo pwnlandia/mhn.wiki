@@ -1,4 +1,4 @@
-Send "jason DOT trost AT anomali DOT com" one or more of the UUIDs from your honeypots.  These can be found on your MHN's sensors page.  
+Send "mhn AT anomali DOT com" (this is an internal email alias at Anomali) one or more of the UUIDs from your honeypots.  These can be found on your MHN's sensors page.  
 
 ![sensors-uuids](https://cloud.githubusercontent.com/assets/820464/18087823/18590c92-6e85-11e6-846b-112b09b2c680.png)
 
