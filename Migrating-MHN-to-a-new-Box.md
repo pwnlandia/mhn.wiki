@@ -19,3 +19,4 @@ Migrating MHN:
 * rsync the entire `/var/log/mhn/*` directory down to your new box
 * dump the data from mongo DB on the old box (hpfeeds and mnemosyne DBs) using `mondodump`
 * then import the data into MongoDB on the new box using `mongoimport`
+* reconfigure all honeypots' hpfeeds to point to the new IP address of the MHN server.
