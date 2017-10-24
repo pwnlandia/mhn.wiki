@@ -1,5 +1,3 @@
-# MHN Troubleshooting
-
 This is a Work in Progress troubleshooting guide to MHN, compiled from responses to questions
 sent to the MHN Google Group (modern-honey-network@googlegroups.com).
 
@@ -410,4 +408,14 @@ Then restart mhn-uwsgi:
 
 ```
 sudo supervisorctl restart mhn-uwsgi
+```
+
+## MHN Server fails to start after reboot
+
+- Ubuntu 16.04
+It's likely mongodb isn't running after reboot.
+
+```
+sudo systemctl start mongodb
+sudo supervisorctl restart all
 ```
