@@ -5,6 +5,16 @@
 * [Troubleshooting Snort and MHN](Troubleshooting-Snort-and-MHN)
 * [Downtime Alerting via Email](Downtime-Alerting-via-Email)
 
+## Sensors/Honeypots
+
+* [List of Supported Honeypots/Sensors](List-of-Supported-Sensors)
+* [Deploying Dionaea on a Raspberry Pi](Deploying-Dionaea-on-a-Raspberry-Pi)
+* [Howto: Add Support for New Sensors to the MHN](Howto%3A-Add-Support-for-New-Sensors-to-the-MHN)
+* [Incorporate an already deployed Honeypot into MHN](Incorporate-an-already-deployed-Honeypot-into-MHN)
+* [Running Multiple Honeypots on the same server](Running-Multiple-Honeypots-on-the-same-server)
+* [Uninstalling Honeypots](Uninstalling-Honeypots)
+* [Sniff on a difference interface than eth0 for Snort and p0f](Sniff-on-a-difference-interface-than-eth0-for-Snort-and-p0f)
+
 ## Data
 
 * [Exporting Honeypot Data from MHN](Exporting-Honeypot-Data-from-MHN)
@@ -14,15 +24,6 @@
 * [R package for MHN REST APIs](https://github.com/hrbrmstr/mhn) by [Bob Rudis (@hrbrmstr)](https://twitter.com/hrbrmstr)
 * [Deleting Data from MHN](Deleting-Data-from-MHN)
 * [Getting Access to the MHN Community Data](Getting-Access-to-the-MHN-Community-Data)
-
-## Sensors/Honeypots
-
-* [Deploying Dionaea on a Raspberry Pi](Deploying-Dionaea-on-a-Raspberry-Pi)
-* [Howto: Add Support for New Sensors to the MHN](Howto%3A-Add-Support-for-New-Sensors-to-the-MHN)
-* [Incorporate an already deployed Honeypot into MHN](Incorporate-an-already-deployed-Honeypot-into-MHN)
-* [Running Multiple Honeypots on the same server](Running-Multiple-Honeypots-on-the-same-server)
-* [Uninstalling Honeypots](Uninstalling-Honeypots)
-* [Sniff on a difference interface than eth0 for Snort and p0f](Sniff-on-a-difference-interface-than-eth0-for-Snort-and-p0f)
 
 ## Development
 
