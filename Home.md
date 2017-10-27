@@ -1,8 +1,3 @@
-## Training
-
-* [BSidesLV 2015: Deploying Managing and Leveraging Honeypots in the Enterprise Using Open Source Tools (Slides)](http://www.slideshare.net/jasontrost/deploying-managing-and-leveraging-honeypots-in-the-enterprise-using-open-source-tools)
-* [BSidesLV 2015: Deploying Managing and Leveraging Honeypots in the Enterprise Using Open Source Tools (Exercises)](http://bit.ly/honey-labs)
-
 ## Support/Troubleshooting
 
 * [MHN Troubleshooting Guide](MHN-Troubleshooting-Guide).  
@@ -31,7 +26,7 @@
 
 ## Development
 
-* [Getting up and running using Vagrant](Getting-up-and-running-using-Vagrant) -- this guide is for how to setup a development environment using Vagrant.  This should not be used for setting up anything operational or production oriented.
+* [Getting up and running using Vagrant](Getting-up-and-running-using-Vagrant) -- this guide is for how to setup a development environment using Vagrant. This should not be used for setting up anything operational or production oriented.
 
 ## Security
 
@@ -47,3 +42,9 @@
 * [Customizing Maxmind IP Geo DB for Internal Networks for Honeymap and MHN visualization](Customizing-Maxmind-IP-Geo-DB-for-Internal-Networks)
 * [Sinkhole Use Case](Sinkhole-Use-Case)
 * [Running MHN In Docker](Running-MHN-in-Docker)
+
+## Training
+
+* [BSidesLV 2015: Deploying Managing and Leveraging Honeypots in the Enterprise Using Open Source Tools (Slides)](http://www.slideshare.net/jasontrost/deploying-managing-and-leveraging-honeypots-in-the-enterprise-using-open-source-tools)
+* [BSidesLV 2015: Deploying Managing and Leveraging Honeypots in the Enterprise Using Open Source Tools (Exercises)](http://bit.ly/honey-labs)
+
