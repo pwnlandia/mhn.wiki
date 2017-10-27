@@ -1,5 +1,3 @@
-# Running MHN Over HTTPS
-
 Note: This [howto](https://www.digitalocean.com/community/tutorials/how-to-secure-nginx-with-let-s-encrypt-on-ubuntu-14-04) may be useful for more context on setting up HTTPS in general using nginx on ubuntu.
 
 Copy your SSL key files into `/etc/ssl/private/`.
