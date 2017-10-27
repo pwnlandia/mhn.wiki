@@ -3,7 +3,7 @@
 * [MHN Troubleshooting Guide](MHN-Troubleshooting-Guide).  
 * [modern-honey-network Google Group](https://groups.google.com/forum/#!forum/modern-honey-network)
 * [Troubleshooting Snort and MHN](Troubleshooting-Snort-and-MHN)
-* [Alerting via Email](Email-Alerting)
+* [Downtime Alerting via Email](Email-Alerting)
 
 ## Data
 
