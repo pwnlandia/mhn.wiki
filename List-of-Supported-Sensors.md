@@ -1,6 +1,6 @@
 (This page is in progress. Information listed here may be inaccurate and misleading.)
 
-## Ubuntu 14.04/16.04
+## Deploy Scripts in Default Install
 * [Conpot](Conpot-Sensor)(Ubuntu 14.04/16.04)
 * [Wordpot](Wordpot-Sensor)(Ubuntu 14.04/16.04)
 * [Shockpot](Shockpot-Sensor)(Ubuntu 14.04/16.04)
