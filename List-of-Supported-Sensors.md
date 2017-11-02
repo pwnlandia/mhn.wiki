@@ -4,12 +4,15 @@
 
 ## Ubuntu 14.04/16.04
 * [Conpot](Conpot-Sensor)
+* [Wordpot](Wordpot-Sensor)
+* [Shockpot](Shockpot-Sensor)
+
+## Ubuntu 16.04
+* [Cowrie](Cowrie-Sensor)
 
 ## TBD
-* [Shockpot](Shockpot-Sensor)
-* [Wordpot](Wordpot-Sensor)
 * [p0f](p0f-Sensor)
-* [Cowrie](Cowrie-Sensor)
+
 * [Suricata](Suricata-Sensor)
 * [Dionaea](Dionaea-Sensor)
 * [Glastopf](Glastopf-Sensor)
