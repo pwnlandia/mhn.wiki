@@ -6,12 +6,13 @@
 * [Conpot](Conpot-Sensor)
 * [Wordpot](Wordpot-Sensor)
 * [Shockpot](Shockpot-Sensor)
+* [p0f](p0f-Sensor)
 
 ## Ubuntu 16.04
 * [Cowrie](Cowrie-Sensor)
 
 ## TBD
-* [p0f](p0f-Sensor)
+
 
 * [Suricata](Suricata-Sensor)
 * [Dionaea](Dionaea-Sensor)
