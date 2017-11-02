@@ -8,10 +8,10 @@
 * [Suricata](Suricata-Sensor) (Ubuntu 14.04/16.04)
 * [Glastopf](Glastopf-Sensor) (Ubuntu 14.04/16.04)
 * [ElasticHoney](ElasticHoney-Sensor) (Ubuntu 14.04/16.04)
+* [Amun](Amun-Sensor) (Ubuntu 14.04/16.04)
 
 * [Cowrie](Cowrie-Sensor) (Ubuntu 16.04)
 
 * [Dionaea](Dionaea-Sensor) (Ubuntu 14.04 and Centos 7)
 
-* [Amun](Amun-Sensor)
 * [Snort](Snort-Sensor)
