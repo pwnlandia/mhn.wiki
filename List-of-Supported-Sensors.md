@@ -11,5 +11,7 @@
 * [Amun](Amun-Sensor) (Ubuntu 14.04/16.04)
 * [Snort](Snort-Sensor) (Ubuntu 14.04/16.04)
 * [Cowrie](Cowrie-Sensor) (Ubuntu 16.04)
-* [Dionaea](Dionaea-Sensor) (Ubuntu 14.04 and Centos 7)
+* [Dionaea](Dionaea-Sensor) (Ubuntu 14.04, Centos 7)
 
+## Misc
+* [Dionaea](Dionaea-Sensor) (Raspberry Pi)
