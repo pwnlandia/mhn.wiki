@@ -1,5 +1,3 @@
-(This page is in progress. Information listed here may be inaccurate and misleading.)
-
 ## Sensors and Supported OS
 * [Conpot](Conpot-Sensor) (Ubuntu 14.04/16.04)
 * [Wordpot](Wordpot-Sensor) (Ubuntu 14.04/16.04)
