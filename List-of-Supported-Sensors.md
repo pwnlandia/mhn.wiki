@@ -9,7 +9,7 @@
 * [Amun](Amun-Sensor) (Ubuntu 14.04/16.04)
 * [Snort](Snort-Sensor) (Ubuntu 14.04/16.04)
 * [Cowrie](Cowrie-Sensor) (Ubuntu 16.04)
-* [Dionaea](Dionaea-Sensor) (Ubuntu 14.04, Centos 7)
+* [Dionaea](Dionaea-Sensor) (Ubuntu 14.04, Centos 7, Raspberry Pi)
 
-## Misc
-* [Dionaea](Dionaea-Sensor) (Raspberry Pi)
+### Notes
+Kippo is no longer a supported honeypot. It has since been replaced by an actively developed fork called Cowrie.
