@@ -1,4 +1,3 @@
-## About
 [Wordpot](https://github.com/gbrindisi/wordpot) is a "Wordpress honeypot which detects probes for plugins, themes, timthumb and other common files used to fingerprint a Wordpress installation."
 
 ## Deployment
