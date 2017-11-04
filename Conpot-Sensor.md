@@ -1,4 +1,3 @@
-## About
 [Conpot](http://conpot.org/) is a "low interactive server side Industrial Control Systems honeypot designed to be easy to deploy, modify and extend."
 
 ## Deployment
