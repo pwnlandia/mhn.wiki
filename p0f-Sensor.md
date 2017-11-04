@@ -1,4 +1,3 @@
-## About
 [p0f](http://lcamtuf.coredump.cx/p0f3/) is a "tool that utilizes an array of sophisticated, purely passive traffic
 fingerprinting mechanisms to identify the players behind any incidental TCP/IP
 communications (often as little as a single normal SYN) without interfering in
