@@ -12,14 +12,14 @@ Then,
 ### No such file or directory: '/opt/GeoLite2-City.mmdb'
 You will need to download and extract the latest GeoLite2 databases. MHN uses GeoLite2-City and GeoLite2-ASN. To get both, run the following commands as root (or run this script, https://gist.github.com/d1str0/e9967dfc52d1e0798be5bc914911f0f1):
 ```
-    cd /opt/
-    mkdir GeoLite2-City
-    wget https://geolite.maxmind.com/download/geoip/database/GeoLite2-City.tar.gz -O GeoLite2-City.tar.gz
-    tar xvf GeoLite2-City.tar.gz -C GeoLite2-City --strip-components 1
-    mv GeoLite2-City/GeoLite2-City.mmdb ./
-    mkdir GeoLite2-ASN
-    wget https://geolite.maxmind.com/download/geoip/database/GeoLite2-ASN.tar.gz -O GeoLite2-ASN.tar.gz
-    tar xvf GeoLite2-ASN.tar.gz -C GeoLite2-ASN --strip-components 1
-    mv GeoLite2-ASN/GeoLite2-ASN.mmdb ./
+cd /opt/
+mkdir GeoLite2-City
+wget https://geolite.maxmind.com/download/geoip/database/GeoLite2-City.tar.gz -O GeoLite2-City.tar.gz
+tar xvf GeoLite2-City.tar.gz -C GeoLite2-City --strip-components 1
+mv GeoLite2-City/GeoLite2-City.mmdb ./
+mkdir GeoLite2-ASN
+wget https://geolite.maxmind.com/download/geoip/database/GeoLite2-ASN.tar.gz -O GeoLite2-ASN.tar.gz
+tar xvf GeoLite2-ASN.tar.gz -C GeoLite2-ASN --strip-components 1
+mv GeoLite2-ASN/GeoLite2-ASN.mmdb ./
 ```
 
