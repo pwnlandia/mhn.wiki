@@ -1,7 +1,7 @@
 With the latest code changes, pushed Wednesday, March 27, 2019, MHN now uses the GeoLite2 database set for geolocation. The latest install scripts should work perfectly out of the box (if not, please don't hesitate to raise an issue). However, if you decide to update your MHN installation to the latest code, you will not immediately get the GeoLite2 databases and will most likely need to run some tweaks.
 
 ## geoloc
-If geoloc fails to spawn, check the latest lines in /var/log/mhn/geoloc.err
+If geoloc fails to spawn, check the latest lines in `/var/log/mhn/geoloc.err`
 
 ### geoip2.database module not found
 Run the following to download and install geoip2:
