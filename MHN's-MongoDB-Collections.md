@@ -2,7 +2,7 @@ Note: The `_id` field has been omitted from each of the examples below.
 
 # nmemosyne database
 
-This mongo database is populated by [ThreatStream's fork of mnemosyne](https://github.com/threatstream/mnemosyne).  Here are the collections it uses.
+This mongo database is populated by [Pwnlandia's fork of mnemosyne](https://github.com/Pwnlandia/mnemosyne).  Here are the collections it uses.
 
 ## counts
 
@@ -116,7 +116,7 @@ Example:
 
 ## metadata
 
-Meta stored around IP addresses.  This is used as a pre-computed collection of observations around an attacker IP.  Mainly used for p0f data.  This was added by ThreatStream specifically for MHN.
+Meta stored around IP addresses.  This is used as a pre-computed collection of observations around an attacker IP.  Mainly used for p0f data.  This was added by Pwnlandia specifically for MHN.
 
 ```
 {
@@ -164,7 +164,7 @@ This database is used by the hpfeeds broker.
 
 ## auth_key
 
-This collection is populated as new hpfeeds users are added using this script: https://github.com/threatstream/hpfeeds/blob/master/broker/add_user.py.
+This collection is populated as new hpfeeds users are added using this script: https://github.com/Pwnlandia/hpfeeds/blob/master/broker/add_user.py.
 
 Example record:
 
