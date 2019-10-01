@@ -1,4 +1,4 @@
-Thanks to @epicism for this contribution, [source here](https://github.com/threatstream/mhn/issues/169).
+Thanks to @epicism for this contribution, [source here](https://github.com/Pwnlandia/mhn/issues/169).
 
 Hello all,
 
@@ -20,7 +20,7 @@ apt-get update
 apt-get upgrade -y 
 apt-get install git wget gcc supervisor -y 
 cd /opt/ 
-git clone https://github.com/threatstream/mhn.git 
+git clone https://github.com/Pwnlandia/mhn.git 
 cd mhn
 
 cat > /etc/supervisor/conf.d/mhntodocker.conf <<EOF
