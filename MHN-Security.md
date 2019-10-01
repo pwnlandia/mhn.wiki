@@ -12,7 +12,7 @@ MHN Server creates a self signed SSL certificate for basic HTTPS security at ins
 
 ## Honeypot Security
 
-The honeypot's and install scripts are all open source projects and were selected by the ThreatStream labs team to minimize the security risks (low-medium interaction only).  We think there is very-low risk to using the default MHN honeypots on a corporate or enterprise network in a production security environment and have seen many companies so far do so.
+The honeypot's and install scripts are all open source projects.  We think there is very-low risk to using the default MHN honeypots on a corporate or enterprise network in a production security environment and have seen many companies so far do so.
 
 What the user needs to consider:
 OS patching on the honeypot systems themselves is important and something that should not be ignored.
