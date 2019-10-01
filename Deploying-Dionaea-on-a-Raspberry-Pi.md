@@ -126,4 +126,4 @@ For questions regarding this article, please contact <modern-honey-network@googl
 
 ### Notes
 * The steps for installing Dionaea on the Raspberry Pi can be found on this [blog post](http://droidtoo.blogspot.com/2013/05/setting-up-dionaea-on-raspberry-pi.html).
-* If you're deploying on an internal network, please follow our [guide](https://github.com/threatstream/mhn/wiki/Getting-up-and-running-using-Vagrant).
+* If you're deploying on an internal network, please follow our [guide](https://github.com/Pwnlandia/mhn/wiki/Getting-up-and-running-using-Vagrant).
