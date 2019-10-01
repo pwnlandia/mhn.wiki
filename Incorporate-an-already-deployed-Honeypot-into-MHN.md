@@ -25,7 +25,7 @@ python add_user.py "$IDENT" "$SECRET" "$PUBLISH_CHANNELS" "$SUBSCRIBE_CHANNELS"
 
 ## 3. Configure the honeypot
 
-Configure the honeypot's hfeeds section to use your MHN server's IP, identifier, secret, and channels.  The deploy_*.sh scripts in https://github.com/threatstream/mhn/tree/master/scripts/ have the specific steps for specific sensor.  Please look at these scripts to see which configs need to be modified.
+Configure the honeypot's hfeeds section to use your MHN server's IP, identifier, secret, and channels.  The deploy_*.sh scripts in https://github.com/Pwnlandia/mhn/tree/master/scripts/ have the specific steps for specific sensor.  Please look at these scripts to see which configs need to be modified.
 
 ## 4. Restart the honeypot
 
