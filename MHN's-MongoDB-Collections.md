@@ -6,7 +6,7 @@ This mongo database is populated by [Pwnlandia's fork of mnemosyne](https://gith
 
 ## counts
 
-Precomputed summaries of counts over time ranges designed to speed up some aggregation queries.  This was added by ThreatStream specifically for MHN.
+Precomputed summaries of counts over time ranges designed to speed up some aggregation queries.  This was added by Pwnlandia specifically for MHN.
 
 Examples:
 
