@@ -4,7 +4,7 @@ MHN stores its honeypot event and aggregated event data in mongodb.  This is a s
 
 ## MHN web APIs.  
 
-See https://github.com/threatstream/mhn/wiki/MHN-REST-APIs
+See https://github.com/Pwnlandia/mhn/wiki/MHN-REST-APIs
 
 ## mongoexport 
 
@@ -23,4 +23,4 @@ mongoexport --db mnemosyne --collection session --fields=source_ip,destination_i
 mongoexport --db mnemosyne --collection session --fields=source_ip,destination_ip --csv
 ```
 
-See https://github.com/threatstream/mhn/wiki/MHN's-MongoDB-Collections for the types of data data can be dumped from mongo.
+See https://github.com/Pwnlandia/mhn/wiki/MHN's-MongoDB-Collections for the types of data data can be dumped from mongo.
