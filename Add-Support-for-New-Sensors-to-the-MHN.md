@@ -13,7 +13,7 @@ hpclient = hpfeeds.new(host, port, ident, secret)
 hpclient.publish("channel.events", json.dumps({"src_ip": "4.4.4.4", "dst_ip": "2.1.12.1" }))
 ```
 
-Full Example for Wordpot: https://github.com/threatstream/wordpot/pull/1/files
+Full Example for Wordpot: https://github.com/Pwnlandia/wordpot/pull/1/files
 
 ## Honeymap Support
 
@@ -37,11 +37,11 @@ Add a function that will take a record from your sensor, normalize it and perfor
 'countrycode2'
 ```
 
-Full example for Wordpot: https://github.com/threatstream/hpfeeds/pull/9/files
+Full example for Wordpot: https://github.com/Pwnlandia/hpfeeds/pull/9/files
 
 ---
 
-Also, update MHN's install script for honeymap so it subscribes to the new honeypot's channel.  Example: https://github.com/threatstream/mhn/blob/master/scripts/install_honeymap.sh
+Also, update MHN's install script for honeymap so it subscribes to the new honeypot's channel.  Example: https://github.com/Pwnlandia/mhn/blob/master/scripts/install_honeymap.sh
 
 ```
 cat > /opt/hpfeeds/geoloc.json <<EOF
@@ -82,7 +82,7 @@ session = {
 }
 ```
 
-Full Example for Wordpot: https://github.com/threatstream/mnemosyne/pull/7/files
+Full Example for Wordpot: https://github.com/Pwnlandia/mnemosyne/pull/7/files
 
 When deploying this new code make sure the new channel name (e.g. `wordpot.events`) is appended to the `channel` variable in mnemosyne's config file `/opt/mnemosyne/mnemosyne.cfg`.  If this is not done mnemosyne will not even see these new events.
 
@@ -90,7 +90,7 @@ When deploying this new code make sure the new channel name (e.g. `wordpot.event
 
 Lastly, you need to create a script that can be used to automatically deploy the honeypot/sensor and register the honeypot and its data flows with MHN. 
 
-See the example script and script registration for Wordpot: https://github.com/threatstream/mhn/pull/67/files
+See the example script and script registration for Wordpot: https://github.com/Pwnlandia/mhn/pull/67/files
 
 When deploying this new code, make sure to update the `/opt/mhn/server/config.py` with the mapping of the honeypot to the channels it is allowed to publish to.  Example:
 
@@ -146,7 +146,7 @@ WriteResult({ "nMatched" : 1, "nUpserted" : 0, "nModified" : 1 })
 
 Here is general what is required to get a new honeypot/sensor to work with MHN:
 
-1.  **hpfeeds** - The sensor should support the HPFeeds transport mechanism to ship log events (as JSON) in realtime and this should be configurable in some way so we can deploy automatically.  This is how we did it for Kippo: https://github.com/threatstream/kippo/compare/desaster:master...master.  If the log data is simple, then it is much easier than this.
-2. **deploy scrip** - The sensor needs to be deployable and configurable in an automated fashion so we can create a deploy script for it.  This is how we did it for Kippo: https://github.com/threatstream/mhn/compare/8fbd8d5651d8df96d42a8e8839b5310b562d53e8...master
-3. **mnemosyne normalizer** - Add a normalizer to convert the sensor's JSON format/schema to mnemsyne's schema (kippo example: https://github.com/threatstream/mnemosyne/blob/master/normalizer/modules/kippo_events.py).  This is for data ingest into MongoDB.
-4. **honeymap processsor** - Lastly, add a processor for honeymap (similar to mnemosyne's normalizer).  Kippo's processor:  https://github.com/threatstream/hpfeeds/blob/master/examples/geoloc/processors.py#L118.  This enables the events to be visualized in realtime.
+1.  **hpfeeds** - The sensor should support the HPFeeds transport mechanism to ship log events (as JSON) in realtime and this should be configurable in some way so we can deploy automatically.  This is how we did it for Kippo: https://github.com/Pwnlandia/kippo/compare/desaster:master...master.  If the log data is simple, then it is much easier than this.
+2. **deploy scrip** - The sensor needs to be deployable and configurable in an automated fashion so we can create a deploy script for it.  This is how we did it for Kippo: https://github.com/Pwnlandia/mhn/compare/8fbd8d5651d8df96d42a8e8839b5310b562d53e8...master
+3. **mnemosyne normalizer** - Add a normalizer to convert the sensor's JSON format/schema to mnemsyne's schema (kippo example: https://github.com/Pwnlandia/mnemosyne/blob/master/normalizer/modules/kippo_events.py).  This is for data ingest into MongoDB.
+4. **honeymap processsor** - Lastly, add a processor for honeymap (similar to mnemosyne's normalizer).  Kippo's processor:  https://github.com/Pwnlandia/hpfeeds/blob/master/examples/geoloc/processors.py#L118.  This enables the events to be visualized in realtime.
