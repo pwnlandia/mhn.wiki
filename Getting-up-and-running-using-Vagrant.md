@@ -2,7 +2,7 @@ Make sure you have [vagrant](http://www.vagrantup.com/downloads.html) installed 
 
 From your dev workstation, run these commands:
 
-	git clone https://github.com/threatstream/mhn.git
+	git clone https://github.com/Pwnlandia/mhn.git
 	cd mhn
 	vagrant up
 
@@ -12,7 +12,7 @@ At this point, you should have 2 VMs running and you can access them by using th
 	vagrant ssh server
 	vagrant ssh honeypot
 
-Using the included [Vagrantfile](https://github.com/threatstream/mhn/blob/master/Vagrantfile) config the two machines will be deployed together on a private network.  Here are the machines' IPs on the private network.  These are only needed for communications between these two VMs and likely will not work elsewhere.
+Using the included [Vagrantfile](https://github.com/Pwnlandia/mhn/blob/master/Vagrantfile) config the two machines will be deployed together on a private network.  Here are the machines' IPs on the private network.  These are only needed for communications between these two VMs and likely will not work elsewhere.
 
 	MHN Server:   10.254.254.100  <== this important when configuring MHN below
 	MHN Honeypot: 10.254.254.101
@@ -26,7 +26,7 @@ Now, lets walk through an install of MHN server and a dionaea honeypot
 	$ sudo su -
 	$ apt-get install -y git
 	$ cd /opt/
-	$ git clone https://github.com/threatstream/mhn.git
+	$ git clone https://github.com/Pwnlandia/mhn.git
 	$ cd mhn/scripts
 	$ ./install_hpfeeds.sh ; ./install_mnemosyne.sh ; ./install_honeymap.sh
 
